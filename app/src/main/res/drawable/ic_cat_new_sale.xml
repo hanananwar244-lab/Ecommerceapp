@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Back gold tag -->
+    <path
+        android:fillColor="#DFB456"
+        android:pathData="M21,11 L33,11 L37,16 L33,36 L19,36 Z" />
+    <!-- Front burgundy fashion boutique tag -->
+    <path
+        android:fillColor="#A10D19"
+        android:pathData="M14,14 L26,11 L31,17 L27,38 L12,34 Z" />
+    <!-- Tag eyelet ring -->
+    <path
+        android:fillColor="#FFF8F5"
+        android:pathData="M21.5,15.5 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <!-- Hanging string -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#222225"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M21.5,15.5 C21.5,9.5 26,8 28.5,11" />
+    <!-- Gold sparkle star inside tag -->
+    <path
+        android:fillColor="#F9E090"
+        android:pathData="M20.5,21 L21.7,24.8 L25.5,26 L21.7,27.2 L20.5,31 L19.3,27.2 L15.5,26 L19.3,24.8 Z" />
+</vector>

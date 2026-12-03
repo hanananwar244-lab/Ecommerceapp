@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Back heel silhouette -->
+    <path
+        android:fillColor="#2D2D31"
+        android:pathData="M14,14 C15.5,21 20,27 29,29 C33.5,30 37.5,31 39,33 C39,34.5 34,35 28,34.5 C21,33.5 16,28 13,22 L12.5,35 L11,35 L11.5,18 C11.5,15.5 12.8,14 14,14 Z" />
+    <!-- Front stiletto pump -->
+    <path
+        android:fillColor="#161618"
+        android:pathData="M15.5,15 C17.5,22 22,28 31,30.5 C35.5,31.5 39.5,32.5 41,34.5 C41,36 35,36.5 28.5,36 C21.5,35 16.5,30 14,24 L13.5,38 L11.8,38 L12.4,19.5 C12.6,16.8 14,15 15.5,15 Z" />
+    <!-- Glossy toe highlight -->
+    <path
+        android:fillColor="#484850"
+        android:pathData="M31.5,32 C34.5,32.6 37.5,33.4 38.8,34.2 C36.5,34.6 33.5,34 31,33.2 Z" />
+    <!-- Inner sole beige lining -->
+    <path
+        android:fillColor="#D9C3B0"
+        android:pathData="M16,17.5 C18.2,23.5 22.5,28 29,30.2 C25,29.6 19.5,26.5 16.2,20.5 Z" />
+</vector>

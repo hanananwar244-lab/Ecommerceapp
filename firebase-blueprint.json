@@ -1,0 +1,146 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated customer profile stored per Firebase user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID" },
+        "displayName": { "type": "string", "description": "Customer display name" },
+        "email": { "type": "string", "description": "Customer email address" },
+        "phone": { "type": "string", "description": "Customer Pakistan phone number" },
+        "photoUrl": { "type": "string", "description": "Profile photo URL" },
+        "shopifyCustomerEmail": { "type": "string", "description": "Linked Shopify customer email" },
+        "notificationsEnabled": { "type": "boolean", "description": "Push notification preference" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp" }
+      },
+      "required": ["userId", "displayName", "notificationsEnabled", "createdAt", "updatedAt"]
+    },
+    "DeliveryAddress": {
+      "title": "DeliveryAddress",
+      "description": "Saved Pakistan delivery address for Cash on Delivery checkout.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase UID" },
+        "label": { "type": "string", "description": "Address label such as Home or Office" },
+        "fullName": { "type": "string", "description": "Recipient full name" },
+        "phone": { "type": "string", "description": "Recipient phone number" },
+        "province": { "type": "string", "description": "Province in Pakistan" },
+        "city": { "type": "string", "description": "City in Pakistan" },
+        "area": { "type": "string", "description": "Area or sector" },
+        "streetAddress": { "type": "string", "description": "Complete street address" },
+        "postalCode": { "type": "string", "description": "Optional postal code" },
+        "deliveryInstructions": { "type": "string", "description": "Optional courier notes" },
+        "defaultAddress": { "type": "boolean", "description": "Whether this is the default address" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "label", "fullName", "phone", "province", "city", "area", "streetAddress", "defaultAddress", "createdAt", "updatedAt"]
+    },
+    "WishlistItem": {
+      "title": "WishlistItem",
+      "description": "Synced wishlist product entry.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "productHandle": { "type": "string" },
+        "title": { "type": "string" },
+        "pricePkr": { "type": "number" },
+        "compareAtPricePkr": { "type": "number" },
+        "imageUrl": { "type": "string" },
+        "availableForSale": { "type": "boolean" },
+        "vendor": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "productHandle", "title", "pricePkr", "availableForSale", "createdAt", "updatedAt"]
+    },
+    "CustomerOrder": {
+      "title": "CustomerOrder",
+      "description": "Customer order summary synchronized after Shopify checkout.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "orderNumber": { "type": "string" },
+        "checkoutId": { "type": "string" },
+        "checkoutUrl": { "type": "string" },
+        "subtotalPkr": { "type": "number" },
+        "shippingPkr": { "type": "number" },
+        "totalPkr": { "type": "number" },
+        "paymentMethod": { "type": "string" },
+        "financialStatus": { "type": "string" },
+        "fulfillmentStatus": { "type": "string" },
+        "trackingNumber": { "type": "string" },
+        "trackingUrl": { "type": "string" },
+        "shippingAddressSummary": { "type": "string" },
+        "itemCount": { "type": "integer" },
+        "itemsSummary": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "orderNumber", "totalPkr", "paymentMethod", "financialStatus", "fulfillmentStatus", "shippingAddressSummary", "itemCount", "itemsSummary", "createdAt", "updatedAt"]
+    },
+    "AppNotification": {
+      "title": "AppNotification",
+      "description": "In-app notification entry for collections, promos, and order updates.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "body": { "type": "string" },
+        "type": { "type": "string" },
+        "targetId": { "type": "string" },
+        "readStatus": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "body", "type", "readStatus", "createdAt", "updatedAt"]
+    },
+    "ProductReview": {
+      "title": "ProductReview",
+      "description": "Public verified customer review for a Shopify product.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Author Firebase Auth UID" },
+        "productHandle": { "type": "string", "description": "Shopify product handle" },
+        "authorName": { "type": "string", "description": "Customer display name" },
+        "authorPhotoUrl": { "type": "string", "description": "Optional customer avatar URL" },
+        "rating": { "type": "integer", "description": "Star rating from 1 to 5" },
+        "comment": { "type": "string", "description": "Customer review text" },
+        "photoUrls": { "type": "array", "items": { "type": "string" }, "description": "Up to 2 customer-uploaded product photos" },
+        "fabricAspects": { "type": "array", "items": { "type": "string" }, "description": "Selected Pakistani fashion quality aspects" },
+        "verifiedPurchase": { "type": "boolean", "description": "True only when matched to a recorded order" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "productHandle", "authorName", "rating", "comment", "verifiedPurchase", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Authenticated customer profile document."
+    },
+    "/users/{userId}/addresses/{addressId}": {
+      "schema": { "$ref": "#/entities/DeliveryAddress" },
+      "description": "Saved delivery addresses for the customer."
+    },
+    "/users/{userId}/wishlist/{productId}": {
+      "schema": { "$ref": "#/entities/WishlistItem" },
+      "description": "Customer saved wishlist products."
+    },
+    "/users/{userId}/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/CustomerOrder" },
+      "description": "Customer order history linked to Shopify checkout."
+    },
+    "/users/{userId}/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/AppNotification" },
+      "description": "Customer notification inbox."
+    },
+    "/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/ProductReview" },
+      "description": "Public customer product reviews scoped by productHandle."
+    }
+  }
+}

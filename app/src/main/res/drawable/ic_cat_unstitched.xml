@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M18,55 C18,56.5 46,56.5 46,55 C46,53.8 18,53.8 18,55 Z" />
+    <!-- Folded bottom fabric layer -->
+    <path
+        android:fillColor="#8C0D2F"
+        android:pathData="M14,35 L46,35 C48,35 50,37 50,39 L50,49 C50,51 48,53 46,53 L14,53 C12,53 10,51 10,49 L10,39 C10,37 12,35 14,35 Z" />
+    <!-- Folded middle ivory embroidered layer -->
+    <path
+        android:fillColor="#FFF8F0"
+        android:pathData="M15,24 L47,24 C49,24 51,26 51,28 L51,37 C51,39 49,41 47,41 L15,41 C13,41 11,39 11,37 L11,28 C11,26 13,24 15,24 Z" />
+    <!-- Gold zari border on middle layer -->
+    <path
+        android:fillColor="#D4A441"
+        android:pathData="M11,35 L51,35 L51,37.5 L11,37.5 Z" />
+    <!-- Draped silk/lawn top fold -->
+    <path
+        android:fillColor="#B91C47"
+        android:pathData="M18,13 L45,13 C47,13 49,15 49,17 L49,26 C49,28 47,30 45,30 L18,30 C16,30 14,28 14,26 L14,17 C14,15 16,13 18,13 Z" />
+    <!-- Ribbon & motif -->
+    <path
+        android:fillColor="#F5E6C8"
+        android:pathData="M29,13 L35,13 L35,53 L29,53 Z" />
+    <path
+        android:fillColor="#E3B34C"
+        android:pathData="M32,18 L36,22 L32,26 L28,22 Z" />
+</vector>

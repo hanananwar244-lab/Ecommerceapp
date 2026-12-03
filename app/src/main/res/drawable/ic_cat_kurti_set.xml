@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M20,55 C20,56.5 44,56.5 44,55 C44,53.8 20,53.8 20,55 Z" />
+    <!-- Emerald puffed sleeves -->
+    <path
+        android:fillColor="#26A69A"
+        android:pathData="M24,13 C18,14 14,19 15,24 L21,25 L24,20 Z" />
+    <path
+        android:fillColor="#26A69A"
+        android:pathData="M40,13 C46,14 50,19 49,24 L43,25 L40,20 Z" />
+    <!-- Kurti top -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M24,12 L29,15 L32,14 L35,15 L40,12 L41,31 L23,31 Z" />
+    <!-- Neckline embroidery -->
+    <path
+        android:fillColor="#D1FAE5"
+        android:pathData="M28,12 L32,19 L36,12 L34,12 L32,16 L30,12 Z" />
+    <path
+        android:fillColor="#047857"
+        android:pathData="M31,19 L33,19 L33,26 L31,26 Z" />
+    <!-- Flared culotte / skirt trouser -->
+    <path
+        android:fillColor="#059669"
+        android:pathData="M23,33 L41,33 L47,52 L35,53 L32,41 L29,53 L17,52 Z" />
+    <!-- Center fold & highlight -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M25,34 L29,34 L24,52 L19,51.5 Z" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M35,34 L39,34 L45,51.5 L40,52 Z" />
+</vector>

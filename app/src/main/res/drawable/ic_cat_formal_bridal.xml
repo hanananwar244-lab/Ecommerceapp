@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M15,56 C15,57.5 49,57.5 49,56 C49,54.8 15,54.8 15,56 Z" />
+    <!-- Choli blouse -->
+    <path
+        android:fillColor="#9B0F35"
+        android:pathData="M24,11 L28,14 L32,13 L36,14 L40,11 L43,21 L39,23 L38,20 L26,20 L25,23 L21,21 Z" />
+    <!-- Gold choli embroidery -->
+    <path
+        android:fillColor="#E6B84C"
+        android:pathData="M27,15 L37,15 L37,18 L27,18 Z" />
+    <!-- Flowing bridal lehenga skirt -->
+    <path
+        android:fillColor="#7F0A29"
+        android:pathData="M25,23 L39,23 L52,52 C46,54.5 39,55 32,55 C25,55 18,54.5 12,52 Z" />
+    <!-- Pleat panels -->
+    <path
+        android:fillColor="#B11441"
+        android:pathData="M28,23 L32,23 L29,54.5 L21,53.5 Z" />
+    <path
+        android:fillColor="#B11441"
+        android:pathData="M34,23 L37,23 L45,53.5 L37,54.5 Z" />
+    <!-- Golden zari hem & waistband -->
+    <path
+        android:fillColor="#E6B84C"
+        android:pathData="M24.5,22 L39.5,22 L40,25 L24,25 Z" />
+    <path
+        android:fillColor="#E6B84C"
+        android:pathData="M13.5,48.5 C20,50.5 44,50.5 50.5,48.5 L52,52 C44,54.8 20,54.8 12,52 Z" />
+    <!-- Flowing dupatta drape -->
+    <path
+        android:fillColor="#66E6B84C"
+        android:pathData="M24,11 L15,28 L17,45 L21,44 L19,28 L26,15 Z" />
+</vector>

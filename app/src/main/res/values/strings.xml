@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Dawood Designers</string>
+    <string name="brand_tagline">A NAME OF QUALITY</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_brands">Brands</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_cart">Bag</string>
+    <string name="nav_account">Account</string>
+    <string name="action_search">Search brands, dresses, fabrics</string>
+    <string name="action_continue_shopping">Continue Shopping</string>
+    <string name="action_proceed_checkout">Proceed To Checkout</string>
+    <string name="action_place_order_cod">Complete Cash on Delivery Order</string>
+    <string name="action_sign_in_google">Sign in with Google</string>
+    <string name="action_retry">Retry</string>
+    <string name="cod_badge">Cash on Delivery Available Across Pakistan</string>
+    <string name="guest_checkout_note">Guest checkout enabled. No account required to place your Cash on Delivery order.</string>
+    <string name="store_connection_missing_title">Dawood Designers Store Connection Required</string>
+    <string name="store_connection_missing_body">Storefront API credentials are not configured yet. Add the Dawood Designers storefront access token in Settings to load live products, collections, and Cash on Delivery checkout.</string>
+    <string name="notification_channel_id">dawood_atelier_updates</string>
+    <string name="notification_channel_name">Dawood Designers Updates</string>
+</resources>

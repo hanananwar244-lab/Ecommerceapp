@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M18,55 C18,56.5 46,56.5 46,55 C46,53.8 18,53.8 18,55 Z" />
+    <!-- Luxury winter coat / velvet shawl collar -->
+    <path
+        android:fillColor="#5B1934"
+        android:pathData="M23,12 L14,22 L12,44 L18,46 L21,29 L21,52 L43,52 L43,29 L46,46 L52,44 L50,22 L41,12 L36,15 L28,15 Z" />
+    <!-- Velvet center highlight -->
+    <path
+        android:fillColor="#7B2548"
+        android:pathData="M23,14 L29,28 L29,52 L21,52 L21,26 Z" />
+    <!-- Fur / Pashmina collar -->
+    <path
+        android:fillColor="#D9C3B0"
+        android:pathData="M23,11 C27,15 37,15 41,11 L43,17 C38,22 26,22 21,17 Z" />
+    <!-- Buttons -->
+    <path
+        android:fillColor="#E3B34C"
+        android:pathData="M32,26 m-1.6,0 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+    <path
+        android:fillColor="#E3B34C"
+        android:pathData="M32,34 m-1.6,0 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+    <path
+        android:fillColor="#E3B34C"
+        android:pathData="M32,42 m-1.6,0 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+</vector>

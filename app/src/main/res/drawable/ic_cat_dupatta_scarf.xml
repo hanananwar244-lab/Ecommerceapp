@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Back soft drape layer -->
+    <path
+        android:fillColor="#D99BA8"
+        android:pathData="M14,9 C21,7 29,8 35,12 L37,37 C32,39 27,36 22,38 L13,34 Z" />
+    <!-- Main blush rose dupatta body -->
+    <path
+        android:fillColor="#F0BCC7"
+        android:pathData="M12,11 C19,9 28,11 33,15 L32,40 C26,42 19,39 11,38 Z" />
+    <!-- Diagonal soft shadow fold -->
+    <path
+        android:fillColor="#E39EAE"
+        android:pathData="M18,12 L29,15 L25,39 L16,38 Z" />
+    <!-- Highlight fold -->
+    <path
+        android:fillColor="#FAD8DF"
+        android:pathData="M12,11 L19,12 L16,38 L11,38 Z" />
+    <!-- Gold zari border trim -->
+    <path
+        android:fillColor="#D4A64A"
+        android:pathData="M11,35.5 L32,37.5 L32,39.5 L11,37.5 Z" />
+    <path
+        android:fillColor="#D4A64A"
+        android:pathData="M12,11.5 L33,15 L32.7,16.6 L12,13.1 Z" />
+    <!-- Delicate tassels -->
+    <path
+        android:strokeColor="#C28E36"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M13,38 L12.5,41.5 M17,38.5 L16.5,42 M21,39 L20.5,42.5 M25,39.5 L24.5,42.5 M29,39.8 L28.5,42.5" />
+</vector>

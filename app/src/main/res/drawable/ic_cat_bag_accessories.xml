@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Top handle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1B1B1D"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M18,18 C18,11.5 30,11.5 30,18" />
+    <!-- Side gusset -->
+    <path
+        android:fillColor="#2D2D32"
+        android:pathData="M10.5,20 L14,18 L34,18 L37.5,20 L39,37 C39,38.5 37.8,39.5 36.2,39.5 L11.8,39.5 C10.2,39.5 9,38.5 9,37 Z" />
+    <!-- Main structured bag body -->
+    <path
+        android:fillColor="#171719"
+        android:pathData="M12,19 L36,19 L38,37.2 C38,38.5 37,39.5 35.5,39.5 L12.5,39.5 C11,39.5 10,38.5 10,37.2 Z" />
+    <!-- Upper flap -->
+    <path
+        android:fillColor="#252529"
+        android:pathData="M12,19 L36,19 L35.2,27.5 C35,28.8 34,29.5 32.5,29.5 L15.5,29.5 C14,29.5 13,28.8 12.8,27.5 Z" />
+    <!-- Vertical strap detail -->
+    <path
+        android:fillColor="#111113"
+        android:pathData="M18.5,19 L21,19 L21,29.5 L18.5,29.5 Z M27,19 L29.5,19 L29.5,29.5 L27,29.5 Z" />
+    <!-- Gold turn-lock clasp -->
+    <path
+        android:fillColor="#E0B654"
+        android:pathData="M21.5,26.8 L26.5,26.8 C27,26.8 27.3,27.2 27.3,27.7 L27.3,30.2 C27.3,30.7 27,31 26.5,31 L21.5,31 C21,31 20.7,30.7 20.7,30.2 L20.7,27.7 C20.7,27.2 21,26.8 21.5,26.8 Z" />
+    <path
+        android:fillColor="#B8862D"
+        android:pathData="M23,28.4 L25,28.4 L25,29.4 L23,29.4 Z" />
+</vector>
